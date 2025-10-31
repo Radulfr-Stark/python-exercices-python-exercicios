@@ -1,2 +1,8 @@
-<h1 align="center">Make a program that reads a person's name and shows a welcome message!<br><br>Faça um programa que leia o nome de uma pessoa e mostre uma mensagem de boas-vindas</h1>
-<h2>Remember: to ask information to the user and store this info at memory, you have to declare a variable, then to show that info, use print and set the print function to show this variable.<br><br>Lembre-se: para pedir ao usuário informações e armazenar essas informações na memória, você tem que declarar uma variável, em seguida, para mostrar essas informações, use imprimir e definir a função de impressão para mostrar essa variável</h2>
+# Resolvendo exercícios 002 de Python do Curso em Video
+
+## Enunciado do exercício 002: *Faça um programa que leia o nome de uma pessoa e mostra uma mensagem de boas-vindas.* 
+
+O Curso em Video possui uma playlist de exercícios python resolvidos.
+Para o exercício 002, foi publicado uma solução no youtube, no endereço [Exercício Pyhon # 002 - Respondendo ao Usuário](https://youtu.be/FNqdV5Zb_5Q?list=PLHz_AreHm4dm6wYOIW20Nyg12TAjmMGT-)
+
+### Nível do exercício: *FÁCIL.*

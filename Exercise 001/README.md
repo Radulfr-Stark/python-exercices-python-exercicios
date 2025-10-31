@@ -1,3 +1,8 @@
-<h1 align="center">Create a program that shows "Hello, World!" on screen<br><br>Elabore um programa que mostre "Olá, Mundo!" em tela</h1>
+# Resolvendo exercícios 001 de Python do Curso em Video
 
-<h2>Exploring the print function in Python is excellent at the beginning of studies.<br><br>Explorar a função print em Python é excelente ao início dos estudos.</h2>
+## Enunciado do exercício 001: *Crie um programa que escreva "Olá, Mundo!" na tela.* 
+
+O Curso em Video possui uma playlist de exercícios python resolvidos.
+Para o exercício 001, foi publicado uma solução no youtube, no endereço [Exercício Pyhon # 001 - Deixando tudo pronto](https://youtu.be/nIHq1MtJaKs?list=PLHz_AreHm4dm6wYOIW20Nyg12TAjmMGT-)
+
+### Nível do exercício: *FÁCIL.*
